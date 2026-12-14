@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 2649086392837289683}
   - component: {fileID: 3362711211425276498}
   - component: {fileID: 8707238767006197729}
+  - component: {fileID: 659176370433588107}
+  - component: {fileID: 1592150355776181548}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -82,6 +84,43 @@ MonoBehaviour:
   groundedVelocity: -2
   mouseSensitivity: 0.12
   verticalLookLimit: 85
+--- !u!114 &659176370433588107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912620657115496078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b0752cfc1905472dbba0f92d55acb43, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 100
+  currentHealth: 0
+  isDead: 0
+  onHealthChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onDeath:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1592150355776181548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912620657115496078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b420844065b08ea3db36d40f8d24a17e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBurning
+  burningDuration: 2
+  isBurning: 0
+  remainingBurnTime: 0
+  currentDamagePerSecond: 0
 --- !u!1 &7617952171858260212
 GameObject:
   m_ObjectHideFlags: 0

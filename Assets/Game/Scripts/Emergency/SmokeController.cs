@@ -31,6 +31,14 @@ public class SmokeController : MonoBehaviour
     public bool IsGeneratingSmoke => isGeneratingSmoke;
     public float SmokeDensity => smokeDensity;
 
+    public bool IsHazardous =>
+        initialized &&
+        isActiveAndEnabled &&
+        exposureZone != null &&
+        exposureZone.enabled &&
+        smokeDensity > 0f &&
+        smokeDensity >= exposureThreshold;
+
     public bool ContainsPosition(Vector3 worldPosition)
     {
         if (!initialized || !isActiveAndEnabled)
