@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.AI;
 
 public class FireSource : MonoBehaviour
 {
@@ -9,6 +10,10 @@ public class FireSource : MonoBehaviour
     [SerializeField] private Light fireLight;
     [SerializeField] private AudioSource fireAudio;
     [SerializeField] private BoxCollider damageZone;
+
+    [Header("Navigation")]
+    [SerializeField]
+    private NavMeshObstacle navigationObstacle;
 
     [Header("Light Settings")]
     [SerializeField, Min(0f)] private float baseIntensity = 3f;
@@ -30,6 +35,7 @@ public class FireSource : MonoBehaviour
             smoke == null ||
             fireLight == null ||
             fireAudio == null ||
+            navigationObstacle == null ||
             damageZone == null)
         {
             Debug.LogError(
@@ -80,6 +86,12 @@ public class FireSource : MonoBehaviour
             $"[Fire] {gameObject.name} ignited.",
             this
         );
+
+        // Bloquear la navegacion dentro del incendio activo.
+        if (navigationObstacle != null)
+        {
+            navigationObstacle.enabled = true;
+        }
     }
 
     public void Extinguish()
@@ -112,6 +124,12 @@ public class FireSource : MonoBehaviour
         fireLight.enabled = false;
         fireAudio.Stop();
         damageZone.enabled = false;
+
+        // Restaurar la superficie navegable.
+        if (navigationObstacle != null)
+        {
+            navigationObstacle.enabled = false;
+        }
     }
 
     private void UpdateFireLight()

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8707238767006197729}
   - component: {fileID: 659176370433588107}
   - component: {fileID: 1592150355776181548}
+  - component: {fileID: 922173381277783078}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -96,6 +97,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b0752cfc1905472dbba0f92d55acb43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  simulationManager: {fileID: 0}
   maxHealth: 100
   currentHealth: 0
   isDead: 0
@@ -121,6 +123,22 @@ MonoBehaviour:
   isBurning: 0
   remainingBurnTime: 0
   currentDamagePerSecond: 0
+--- !u!208 &922173381277783078
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912620657115496078}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 0
+  m_Extents: {x: 0.4, y: 0.9, z: 0.4}
+  m_MoveThreshold: 0.1
+  m_Carve: 0
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0.9, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &7617952171858260212
 GameObject:
   m_ObjectHideFlags: 0

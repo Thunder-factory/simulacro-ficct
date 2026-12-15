@@ -10,7 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1700969331168761335}
   - component: {fileID: 722316506816128132}
-  m_Layer: 0
+  - component: {fileID: 2842503981875983304}
+  - component: {fileID: 932421636406420983}
+  - component: {fileID: 8364835745473459452}
+  m_Layer: 7
   m_Name: NPC_Base
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 1280618071059308354}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 3.5, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -55,6 +58,91 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &2842503981875983304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1280618071059308354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2e34c807790d25588994e6a0a06bf31, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCEvacuation
+  targetSafeZone: {fileID: 0}
+  arrivalPointIndex: 0
+  minReactionTime: 0.5
+  maxReactionTime: 2.5
+  evacuationSpeed: 3.2
+  arrivalTolerance: 0.3
+  speedVariation: 0.4
+  minAvoidancePriority: 40
+  maxAvoidancePriority: 60
+  repathVariation: 0.5
+  stuckDetectionTime: 4
+  minimumMovementDistance: 0.1
+  repathInterval: 1
+  currentState: 0
+  reactionTimeRemaining: 0
+  stuckTimer: 0
+  repathTimer: 0
+  evacuationElapsedTime: 0
+  repathAttempts: 0
+  currentDestination: {x: 0, y: 0, z: 0}
+  blockedReason: 
+  individualSpeed: 0
+  individualPriority: 0
+--- !u!136 &932421636406420983
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1280618071059308354}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.3
+  m_Height: 1.8
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.9, z: 0}
+--- !u!54 &8364835745473459452
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1280618071059308354}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &8902775712241413052
 GameObject:
   m_ObjectHideFlags: 0
@@ -67,7 +155,7 @@ GameObject:
   - component: {fileID: 1588315426349420289}
   - component: {fileID: 429204933679095984}
   - component: {fileID: 4008339263054829088}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -163,7 +251,7 @@ CapsuleCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 2
   m_Radius: 0.5
   m_Height: 2
