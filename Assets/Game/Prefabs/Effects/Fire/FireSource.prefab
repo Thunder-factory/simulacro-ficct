@@ -2336,6 +2336,7 @@ GameObject:
   - component: {fileID: 6939268887854029526}
   - component: {fileID: 4229645158502443816}
   - component: {fileID: 2872141914771126493}
+  - component: {fileID: 8058813530338581763}
   m_Layer: 0
   m_Name: DamageZone
   m_TagString: Untagged
@@ -2406,6 +2407,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &8058813530338581763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3248865293041717346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a92d1900a74157d381d791e4e251f3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FireDamage
+  damagePerSecond: 15
 --- !u!1 &3778890452055950112
 GameObject:
   m_ObjectHideFlags: 0
@@ -2441,6 +2455,7 @@ Transform:
   - {fileID: 2619630705983045951}
   - {fileID: 5636142846765985064}
   - {fileID: 6939268887854029526}
+  - {fileID: 2779546422048651587}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &866212536792552725
@@ -2460,6 +2475,7 @@ MonoBehaviour:
   fireLight: {fileID: 5281605451780491735}
   fireAudio: {fileID: 4967128655068356545}
   damageZone: {fileID: 4229645158502443816}
+  navigationObstacle: {fileID: 7231557712831998230}
   baseIntensity: 3
   flickerAmount: 1
   flickerSpeed: 8
@@ -4762,6 +4778,54 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
+--- !u!1 &7409007707371811911
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2779546422048651587}
+  - component: {fileID: 7231557712831998230}
+  m_Layer: 0
+  m_Name: NavigationObstacle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2779546422048651587
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7409007707371811911}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5478165640836286119}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!208 &7231557712831998230
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7409007707371811911}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 1.65, y: 1.25, z: 1.65}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 0
+  m_Center: {x: 0, y: 1.25, z: 0}
+  m_TimeToStationary: 0.1
 --- !u!1 &7685783036492334246
 GameObject:
   m_ObjectHideFlags: 0

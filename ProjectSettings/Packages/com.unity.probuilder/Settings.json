@@ -129,7 +129,7 @@
             {
                 "type": "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
                 "key": "ShapeBuilder.LastSize.Cube",
-                "value": "{\"m_Value\":{\"x\":1.0383955240249634,\"y\":2.9292211532592773,\"z\":-0.6296463012695313}}"
+                "value": "{\"m_Value\":{\"x\":0.8694403171539307,\"y\":0.2664688229560852,\"z\":-0.10347366333007813}}"
             },
             {
                 "type": "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
